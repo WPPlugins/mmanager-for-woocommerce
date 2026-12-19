@@ -1,0 +1,835 @@
+# Copyright (C) 2026 m'Manager
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-14T21:48:20+00:00\n"
+"Project-Id-Version: m'Manager for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/mmanager-for-woocommerce\n"
+"X-Domain: mmanager-for-woocommerce\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: mmanager-for-woocommerce.php:3
+#: includes/class-plugin.php:110
+#: includes/class-plugin.php:125
+#: includes/class-plugin.php:205
+msgid "m'Manager for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: mmanager-for-woocommerce.php:4
+msgid "Issues the store's invoices through m'Manager: e-invoicing network for businesses, e-reporting for consumers, Factur-X for everyone."
+msgstr ""
+
+#. Author of the plugin
+#: mmanager-for-woocommerce.php:9
+#: includes/class-admin-page.php:48
+#: includes/class-order-screen.php:61
+msgid "m'Manager"
+msgstr ""
+
+#. Author URI of the plugin
+#: mmanager-for-woocommerce.php:10
+msgid "https://mmanager.fr/"
+msgstr ""
+
+#: includes/class-admin-page.php:58
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin-page.php:73
+#: includes/class-admin-page.php:196
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: includes/class-admin-page.php:91
+msgid "The m'Manager address must be a public https:// address, with no path."
+msgstr ""
+
+#: includes/class-admin-page.php:96
+msgid "The m'Manager address changed: the integration key was removed. Enter it again."
+msgstr ""
+
+#: includes/class-admin-page.php:102
+msgid "The integration key was not saved: correct the address first."
+msgstr ""
+
+#: includes/class-admin-page.php:107
+msgid "This is not an m'Manager integration key (it starts with mmi_)."
+msgstr ""
+
+#: includes/class-admin-page.php:112
+msgid "The establishment SIRET must be 14 digits."
+msgstr ""
+
+#: includes/class-admin-page.php:125
+msgid "The store identifier may only contain letters, digits, dots, dashes and underscores."
+msgstr ""
+
+#: includes/class-admin-page.php:133
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-admin-page.php:149
+msgid "You are not allowed to send these documents."
+msgstr ""
+
+#. translators: %d: number of documents.
+#: includes/class-admin-page.php:156
+#, php-format
+msgid "%d document is back in the queue."
+msgid_plural "%d documents are back in the queue."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin-page.php:174
+msgid "A run is already in progress, or the connection is not set up."
+msgstr ""
+
+#. translators: 1: number of documents sent, 2: number of documents still waiting or in error.
+#: includes/class-admin-page.php:180
+#, php-format
+msgid "Sent: %1$d. Waiting or in error: %2$d."
+msgstr ""
+
+#: includes/class-admin-page.php:202
+msgid "Sending resumes from this address."
+msgstr ""
+
+#: includes/class-admin-page.php:213
+msgid "The site address changed since the connection to m'Manager was set up. Sending is suspended until an administrator confirms the new address in the plugin settings."
+msgstr ""
+
+#: includes/class-admin-page.php:216
+#: includes/class-admin-page.php:511
+msgid "The saved key can no longer be read, probably because the site's security keys changed. Enter it again."
+msgstr ""
+
+#: includes/class-admin-page.php:219
+msgid "The connection to m'Manager is not set up."
+msgstr ""
+
+#: includes/class-admin-page.php:242
+msgid "m'Manager: invoices are waiting."
+msgstr ""
+
+#: includes/class-admin-page.php:245
+msgid "Open the settings"
+msgstr ""
+
+#: includes/class-admin-page.php:256
+msgid "Confirm the site's new address first."
+msgstr ""
+
+#: includes/class-admin-page.php:261
+msgid "Enter the address and the key, then test again."
+msgstr ""
+
+#: includes/class-admin-page.php:277
+msgid "Connected: m'Manager recognises the key."
+msgstr ""
+
+#: includes/class-admin-page.php:280
+msgid "Key refused: it is unknown or revoked, or its company is closed."
+msgstr ""
+
+#: includes/class-admin-page.php:283
+msgid "Key recognised, but without the \"read invoices\" scope. The plugin needs all three scopes."
+msgstr ""
+
+#. translators: %s: network error.
+#: includes/class-admin-page.php:287
+#: includes/class-outage-email.php:157
+#: includes/class-queue.php:984
+#, php-format
+msgid "m'Manager is unreachable: %s"
+msgstr ""
+
+#: includes/class-admin-page.php:290
+msgid "This address does not answer like m'Manager. Check it: it is the address of your m'Manager space."
+msgstr ""
+
+#. translators: %d: HTTP status.
+#: includes/class-admin-page.php:294
+#, php-format
+msgid "Unexpected response from m'Manager (HTTP %d)."
+msgstr ""
+
+#: includes/class-admin-page.php:310
+msgid "m'Manager e-invoicing"
+msgstr ""
+
+#: includes/class-admin-page.php:318
+msgid "Connection"
+msgstr ""
+
+#: includes/class-admin-page.php:321
+#: includes/class-admin-page.php:406
+msgid "m'Manager address"
+msgstr ""
+
+#: includes/class-admin-page.php:325
+msgid "Set in wp-config.php (MMANAGER_WC_URL)."
+msgstr ""
+
+#: includes/class-admin-page.php:332
+#: includes/class-admin-page.php:410
+msgid "Integration key"
+msgstr ""
+
+#: includes/class-admin-page.php:335
+msgid "Set in wp-config.php (MMANAGER_WC_API_KEY)."
+msgstr ""
+
+#: includes/class-admin-page.php:341
+msgid "A key is saved. Leave empty to keep it."
+msgstr ""
+
+#: includes/class-admin-page.php:342
+msgid "Create it in m'Manager (Settings → Account → Integrations) with all three scopes: invoices:write, payments:write, invoices:read."
+msgstr ""
+
+#. translators: %s: link to the m'Manager website.
+#: includes/class-admin-page.php:348
+#, php-format
+msgid "The key requires an m'Manager subscription: %s"
+msgstr ""
+
+#: includes/class-admin-page.php:358
+msgid "Issuing establishment (SIRET)"
+msgstr ""
+
+#: includes/class-admin-page.php:361
+msgid "If the company has several establishments in m'Manager: the one for this store. Its invoices use its numbering series and SIRET."
+msgstr ""
+
+#: includes/class-admin-page.php:366
+msgid "Invoicing"
+msgstr ""
+
+#: includes/class-admin-page.php:369
+msgid "What the store sells"
+msgstr ""
+
+#: includes/class-admin-page.php:372
+msgid "Goods"
+msgstr ""
+
+#: includes/class-admin-page.php:373
+msgid "Services"
+msgstr ""
+
+#: includes/class-admin-page.php:378
+#: includes/class-admin-page.php:414
+msgid "Store identifier"
+msgstr ""
+
+#. translators: %s: example of external reference.
+#: includes/class-admin-page.php:385
+#, php-format
+msgid "Part of the reference of each document in m'Manager, such as %s. Change it only if several stores issue in the same m'Manager company."
+msgstr ""
+
+#: includes/class-admin-page.php:389
+msgid "Documents have been recorded under it: it can no longer change."
+msgstr ""
+
+#: includes/class-admin-page.php:398
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-admin-page.php:399
+msgid "Save and test the connection"
+msgstr ""
+
+#: includes/class-admin-page.php:411
+msgid "Saved."
+msgstr ""
+
+#: includes/class-admin-page.php:411
+msgid "Not set."
+msgstr ""
+
+#: includes/class-admin-page.php:418
+msgid "Only administrators can change the connection."
+msgstr ""
+
+#: includes/class-admin-page.php:421
+msgid "Documents"
+msgstr ""
+
+#. translators: 1: issued, 2: waiting, 3: in error.
+#: includes/class-admin-page.php:426
+#, php-format
+msgid "Issued: %1$d. Waiting: %2$d. In error: %3$d."
+msgstr ""
+
+#. translators: %s: date and time.
+#: includes/class-admin-page.php:435
+#, php-format
+msgid "Last run: %s."
+msgstr ""
+
+#: includes/class-admin-page.php:442
+#: includes/class-order-screen.php:136
+msgid "Send now"
+msgstr ""
+
+#: includes/class-admin-page.php:444
+msgid "Retry all documents in error"
+msgstr ""
+
+#: includes/class-admin-page.php:464
+msgid "Order"
+msgstr ""
+
+#: includes/class-admin-page.php:465
+msgid "Document"
+msgstr ""
+
+#: includes/class-admin-page.php:466
+msgid "Reason"
+msgstr ""
+
+#: includes/class-admin-page.php:483
+#: includes/class-order-screen.php:129
+msgid "Retry"
+msgstr ""
+
+#: includes/class-admin-page.php:498
+msgid "The address set in wp-config.php with MMANAGER_WC_URL is refused: it must start with https:// and have no path. Until it is corrected, invoices wait in the queue."
+msgstr ""
+
+#: includes/class-admin-page.php:500
+msgid "The integration key is set in wp-config.php: define the m'Manager address there too, with MMANAGER_WC_URL. Until then, invoices wait in the queue."
+msgstr ""
+
+#: includes/class-admin-page.php:505
+msgid "Enter the m'Manager address and the integration key: until then, invoices wait in the queue."
+msgstr ""
+
+#: includes/class-admin-page.php:506
+msgid "The connection to m'Manager is not set up: until an administrator enters it, invoices wait in the queue."
+msgstr ""
+
+#: includes/class-admin-page.php:515
+msgid "WooCommerce taxes are disabled. Every invoice needs its VAT rate: orders will stay in error until taxes are enabled and set up."
+msgstr ""
+
+#. translators: %s: currency code.
+#: includes/class-admin-page.php:520
+#, php-format
+msgid "The store currency is %s. m'Manager only invoices in euros: orders in another currency stay in error and must be invoiced by hand."
+msgstr ""
+
+#: includes/class-admin-page.php:527
+msgid "WooCommerce rounds the tax line by line. m'Manager rounds it once per rate, as the e-invoicing standard requires, so an order may differ from its invoice by a cent. Tick \"Round tax at subtotal level, instead of rounding per line\" under WooCommerce → Settings → Tax."
+msgstr ""
+
+#: includes/class-admin-page.php:531
+msgid "The checkout hides the company name field: a business that gives its SIREN is then invoiced under the name of the person ordering. Show it under Appearance → Customize → WooCommerce → Checkout."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-admin-page.php:537
+#, php-format
+msgid "%s issues its own invoices. Turn its invoice document off: a sale must carry a single invoice number, the m'Manager one. Packing slips can stay."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-admin-page.php:540
+#, php-format
+msgid "%s is active. If it numbers invoices, turn its invoice numbering off: a sale must carry a single invoice number, the m'Manager one."
+msgstr ""
+
+#. translators: %s: date and time.
+#: includes/class-admin-page.php:550
+#, php-format
+msgid "Documents have been waiting since %s. Check the connection, then the scheduled actions (WooCommerce → Status → Scheduled Actions, group mmanager-wc): WP-Cron must run."
+msgstr ""
+
+#. translators: 1: address the connection was set up for, 2: current address.
+#: includes/class-admin-page.php:576
+#, php-format
+msgid "The connection to m'Manager was set up for %1$s, and this site is now %2$s. Sending is suspended: a copy of the site (staging, clone, restored backup) must not issue invoices under the store's name."
+msgstr ""
+
+#: includes/class-admin-page.php:583
+msgid "If this is the store itself at its new address, confirm. If this is a copy, give it its own integration key and store identifier instead, or none."
+msgstr ""
+
+#: includes/class-admin-page.php:588
+msgid "This is the store: resume sending"
+msgstr ""
+
+#: includes/class-checkout.php:57
+#: includes/class-checkout.php:134
+msgid "SIREN or SIRET (businesses)"
+msgstr ""
+
+#: includes/class-checkout.php:135
+msgid "SIREN or SIRET (businesses, optional)"
+msgstr ""
+
+#: includes/class-checkout.php:189
+msgid "For a business purchase: your invoice is then issued to your company, as an e-invoice."
+msgstr ""
+
+#: includes/class-checkout.php:196
+msgid "The SIREN (9 digits) or SIRET (14 digits) is not valid. Check it, or leave the field empty."
+msgstr ""
+
+#: includes/class-client.php:124
+msgid "The m'Manager answer is too large."
+msgstr ""
+
+#: includes/class-documents.php:129
+msgid "The refund was deleted in WooCommerce. Check in m'Manager that no credit note was issued for it."
+msgstr ""
+
+#. translators: %s: credit note number.
+#: includes/class-documents.php:133
+#, php-format
+msgid "This refund was deleted, but its m'Manager credit note %s is issued and stays: cancel it in m'Manager if needed."
+msgstr ""
+
+#: includes/class-documents.php:137
+msgid "The deleted refund's credit note will not be sent to m'Manager."
+msgstr ""
+
+#: includes/class-documents.php:180
+msgid "The order no longer exists."
+msgstr ""
+
+#: includes/class-documents.php:190
+msgid "The refund no longer exists."
+msgstr ""
+
+#: includes/class-documents.php:198
+msgid "The order is not paid."
+msgstr ""
+
+#: includes/class-invoice-email.php:35
+msgid "m'Manager invoice"
+msgstr ""
+
+#: includes/class-invoice-email.php:36
+msgid "Sent to the customer once the invoice or credit note is issued in m'Manager, with its Factur-X PDF attached."
+msgstr ""
+
+#: includes/class-invoice-email.php:53
+msgid "Your {document_type} {document_number} for order {order_number}"
+msgstr ""
+
+#: includes/class-invoice-email.php:60
+msgid "Your {document_type}"
+msgstr ""
+
+#: includes/class-invoice-email.php:67
+msgid "Thank you for your order."
+msgstr ""
+
+#: includes/class-invoice-email.php:95
+msgid "credit note"
+msgstr ""
+
+#: includes/class-invoice-email.php:96
+#: includes/class-invoice-email.php:130
+msgid "invoice"
+msgstr ""
+
+#: includes/class-mapper.php:135
+msgid "The order has no line to invoice."
+msgstr ""
+
+#: includes/class-mapper.php:230
+msgid "Refund"
+msgstr ""
+
+#: includes/class-mapper.php:236
+msgid "Partial refund"
+msgstr ""
+
+#: includes/class-mapper.php:244
+msgid "The refund has no amount to credit."
+msgstr ""
+
+#. translators: %s: ISO currency code of the order.
+#: includes/class-mapper.php:366
+#, php-format
+msgid "The order is in %s. m'Manager only invoices in euros: invoice it in m'Manager, in euros."
+msgstr ""
+
+#: includes/class-mapper.php:395
+msgid "Paid on order"
+msgstr ""
+
+#: includes/class-mapper.php:396
+msgid "Payable on receipt"
+msgstr ""
+
+#: includes/class-mapper.php:496
+msgid "The order has no billing name, and an invoice must name its buyer. Add it to the order, then retry."
+msgstr ""
+
+#: includes/class-mapper.php:613
+msgid "the refunded amount"
+msgstr ""
+
+#. translators: %s: order line name.
+#: includes/class-mapper.php:837
+#, php-format
+msgid "No VAT rate on \"%s\": an exempt sale requires an exemption reason that the store does not hold. Check the taxes of the order, or invoice it in m'Manager."
+msgstr ""
+
+#. translators: %s: shipping method name.
+#: includes/class-mapper.php:852
+#, php-format
+msgid "Shipping — %s"
+msgstr ""
+
+#: includes/class-order-screen.php:88
+msgid "Buyer SIREN or SIRET"
+msgstr ""
+
+#: includes/class-order-screen.php:91
+msgid "Empty for a consumer."
+msgstr ""
+
+#: includes/class-order-screen.php:93
+msgid "None: consumer"
+msgstr ""
+
+#: includes/class-order-screen.php:99
+msgid "The invoice will be issued once the order is paid or completed."
+msgstr ""
+
+#: includes/class-order-screen.php:113
+msgid "PDF"
+msgstr ""
+
+#: includes/class-order-screen.php:116
+msgid "recorded"
+msgstr ""
+
+#: includes/class-order-screen.php:122
+msgid "waiting to be sent"
+msgstr ""
+
+#: includes/class-order-screen.php:127
+msgid "in error"
+msgstr ""
+
+#: includes/class-order-screen.php:141
+msgid "No payment was sent to m'Manager: WooCommerce marked the order paid when it was completed, but neither the payment gateway nor you stated that the money arrived. Tick the box below once it has, then update the order."
+msgstr ""
+
+#: includes/class-order-screen.php:144
+msgid "Payment received"
+msgstr ""
+
+#: includes/class-order-screen.php:145
+msgid "Payment means"
+msgstr ""
+
+#: includes/class-order-screen.php:146
+msgid "Means not stated"
+msgstr ""
+
+#. translators: 1: invoice total, 2: order total.
+#: includes/class-order-screen.php:162
+#, php-format
+msgid "The invoice totals %1$s including VAT and the order %2$s: m'Manager rounds the VAT once per rate, WooCommerce line by line. The payment recorded is the amount the customer paid."
+msgstr ""
+
+#: includes/class-order-screen.php:174
+msgid "The order was cancelled after its invoice. Nothing was sent to m'Manager: an issued invoice is not cancelled. Refund the order to issue its credit note."
+msgstr ""
+
+#: includes/class-order-screen.php:180
+msgid "The buyer (name, address or identifiers) changed after the invoice. The invoice keeps the buyer it was issued to: to change it, issue a credit note and a new invoice in m'Manager."
+msgstr ""
+
+#. translators: 1: amount invoiced, 2: current order amount.
+#: includes/class-order-screen.php:192
+#, php-format
+msgid "The order changed after its invoice: %1$s excl. VAT invoiced, %2$s now. An issued invoice cannot be modified: refund the difference, or record it in m'Manager."
+msgstr ""
+
+#: includes/class-order-screen.php:224
+msgid "m'Manager: the SIREN or SIRET is not valid and was not saved."
+msgstr ""
+
+#: includes/class-order-screen.php:271
+msgid "Bank transfer"
+msgstr ""
+
+#: includes/class-order-screen.php:272
+msgid "Cheque"
+msgstr ""
+
+#: includes/class-order-screen.php:273
+msgid "Cash"
+msgstr ""
+
+#: includes/class-order-screen.php:274
+msgid "Card"
+msgstr ""
+
+#: includes/class-order-screen.php:275
+msgid "Direct debit"
+msgstr ""
+
+#: includes/class-order-screen.php:407
+msgid "Invoices"
+msgstr ""
+
+#. translators: 1: document type, 2: document number.
+#: includes/class-order-screen.php:416
+#, php-format
+msgid "%1$s %2$s (PDF)"
+msgstr ""
+
+#: includes/class-order-screen.php:417
+#: includes/class-order-screen.php:473
+msgid "Credit note"
+msgstr ""
+
+#: includes/class-order-screen.php:417
+#: includes/class-order-screen.php:472
+msgid "Invoice"
+msgstr ""
+
+#: includes/class-order-screen.php:459
+msgid "This document is not available."
+msgstr ""
+
+#: includes/class-order-screen.php:474
+msgid "Payment"
+msgstr ""
+
+#: includes/class-order-screen.php:562
+msgid "Network status unavailable for now."
+msgstr ""
+
+#: includes/class-order-screen.php:576
+msgid "Consumer: not filed on the network, the sale goes into e-reporting."
+msgstr ""
+
+#: includes/class-order-screen.php:581
+msgid "Not filed on the network yet."
+msgstr ""
+
+#. translators: %s: network status as given by m'Manager.
+#: includes/class-order-screen.php:589
+#: includes/class-order-screen.php:595
+#, php-format
+msgid "Network: %s"
+msgstr ""
+
+#. translators: %s: why m'Manager has not filed the invoice yet.
+#: includes/class-order-screen.php:600
+#, php-format
+msgid "Not filed on the network yet: %s"
+msgstr ""
+
+#: includes/class-order-screen.php:604
+msgid "Waiting to be filed on the network."
+msgstr ""
+
+#: includes/class-order-screen.php:607
+msgid "Filed on the network."
+msgstr ""
+
+#: includes/class-order-screen.php:656
+msgid "The PDF is not available right now. Please try again in a moment."
+msgstr ""
+
+#: includes/class-order-screen.php:678
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-outage-email.php:43
+msgid "m'Manager: documents waiting"
+msgstr ""
+
+#: includes/class-outage-email.php:44
+msgid "Sent to the shop manager when documents have been waiting for m'Manager for more than an hour. Once per outage."
+msgstr ""
+
+#: includes/class-outage-email.php:46
+msgid "m'Manager: documents sent"
+msgstr ""
+
+#: includes/class-outage-email.php:47
+msgid "Sent to the shop manager once the documents that were waiting during an outage have all left."
+msgstr ""
+
+#: includes/class-outage-email.php:65
+msgid "Recipient(s)"
+msgstr ""
+
+#. translators: %s: site admin email.
+#: includes/class-outage-email.php:68
+#, php-format
+msgid "Separate addresses with commas. Defaults to %s."
+msgstr ""
+
+#: includes/class-outage-email.php:83
+msgid "[{site_title}] m'Manager: documents waiting to be sent ({count})"
+msgstr ""
+
+#: includes/class-outage-email.php:84
+msgid "[{site_title}] m'Manager: the waiting documents have been sent"
+msgstr ""
+
+#: includes/class-outage-email.php:92
+msgid "Documents waiting for m'Manager"
+msgstr ""
+
+#: includes/class-outage-email.php:93
+msgid "Documents sent to m'Manager"
+msgstr ""
+
+#: includes/class-outage-email.php:157
+#: includes/class-queue.php:984
+msgid "no response"
+msgstr ""
+
+#: includes/class-plugin.php:72
+#: includes/class-plugin.php:146
+msgid "SIREN or SIRET"
+msgstr ""
+
+#: includes/class-plugin.php:156
+msgid "Customer data"
+msgstr ""
+
+#: includes/class-plugin.php:195
+msgid "Suggested text, to adapt to your store."
+msgstr ""
+
+#: includes/class-plugin.php:196
+msgid "Our invoices are issued by m'Manager, our invoicing service. When an order is paid or refunded, we send it your billing name, company, address and email, and, if you gave them, your SIREN or SIRET and VAT number, with the order lines, the amounts and the payment. m'Manager keeps the invoices for the legal retention period. A business invoice is filed through e-invoicing; a sale to a consumer is declared to the tax authorities in totals (e-reporting), as the French reform requires."
+msgstr ""
+
+#. translators: %s: link to the m'Manager privacy policy.
+#: includes/class-plugin.php:200
+#, php-format
+msgid "m'Manager privacy policy: %s"
+msgstr ""
+
+#: includes/class-queue.php:655
+msgid "The stored request is unreadable."
+msgstr ""
+
+#: includes/class-queue.php:667
+msgid "Waiting for the order's invoice."
+msgstr ""
+
+#: includes/class-queue.php:676
+msgid "Waiting for the order's payment."
+msgstr ""
+
+#: includes/class-queue.php:692
+msgid "The order is no longer paid, or no longer exists: nothing was issued."
+msgstr ""
+
+#: includes/class-queue.php:742
+msgid "m'Manager already holds a document under this reference. It will be looked up on the next attempt."
+msgstr ""
+
+#. translators: 1: document number in m'Manager, 2: its amount, 3: amount of this document.
+#: includes/class-queue.php:770
+#, php-format
+msgid "The reference of this document already belongs to %1$s in m'Manager, for %2$s instead of %3$s: probably another order, after a database restore or on a copy of the site. Nothing was issued. Check the store identifier."
+msgstr ""
+
+#: includes/class-queue.php:827
+msgid "m'Manager answered without recording the payment. It will be sent again."
+msgstr ""
+
+#: includes/class-queue.php:840
+msgid "m'Manager answered without the document. It will be looked up on the next attempt."
+msgstr ""
+
+#. translators: %s: number of the document already issued.
+#: includes/class-queue.php:1005
+#, php-format
+msgid "Document already issued under this reference: %s."
+msgstr ""
+
+#. translators: %d: HTTP status.
+#: includes/class-queue.php:1012
+#, php-format
+msgid "HTTP %d response from m'Manager."
+msgstr ""
+
+#. translators: %s: customer first name.
+#: templates/emails/mmanager-wc-invoice.php:27
+#: templates/emails/plain/mmanager-wc-invoice.php:22
+#, php-format
+msgid "Hello %s,"
+msgstr ""
+
+#. translators: 1: credit note number, 2: order number.
+#: templates/emails/mmanager-wc-invoice.php:34
+#: templates/emails/plain/mmanager-wc-invoice.php:27
+#, php-format
+msgid "Please find attached credit note %1$s for your order %2$s."
+msgstr ""
+
+#. translators: 1: invoice number, 2: order number.
+#: templates/emails/mmanager-wc-invoice.php:37
+#: templates/emails/plain/mmanager-wc-invoice.php:29
+#, php-format
+msgid "Please find attached invoice %1$s for your order %2$s."
+msgstr ""
+
+#. translators: 1: number of documents, 2: date and time.
+#: templates/emails/mmanager-wc-outage.php:30
+#: templates/emails/plain/mmanager-wc-outage.php:28
+#, php-format
+msgid "%1$d document of the shop is waiting to be sent to m'Manager, since %2$s."
+msgid_plural "%1$d documents of the shop are waiting to be sent to m'Manager, the oldest since %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/emails/mmanager-wc-outage.php:37
+#: templates/emails/plain/mmanager-wc-outage.php:35
+msgid "Last answer:"
+msgstr ""
+
+#: templates/emails/mmanager-wc-outage.php:39
+#: templates/emails/plain/mmanager-wc-outage.php:38
+msgid "Nothing is lost. The plugin keeps trying, every few minutes at first and then every six hours, for as long as it takes. Each document keeps its reference: it will never be invoiced twice. A second email will follow once everything has left."
+msgstr ""
+
+#: templates/emails/mmanager-wc-outage.php:40
+#: templates/emails/plain/mmanager-wc-outage.php:39
+msgid "If WP-Cron no longer runs on the site, the queue does not either: that is what to restart."
+msgstr ""
+
+#: templates/emails/mmanager-wc-outage.php:44
+#: templates/emails/plain/mmanager-wc-outage.php:41
+msgid "The documents that were waiting to be sent to m'Manager have left."
+msgstr ""
+
+#. translators: %d: number of documents in error.
+#: templates/emails/mmanager-wc-outage.php:49
+#: templates/emails/plain/mmanager-wc-outage.php:45
+#, php-format
+msgid "%d document is in error and waits for a decision in the plugin settings."
+msgid_plural "%d documents are in error and wait for a decision in the plugin settings."
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/emails/mmanager-wc-outage.php:56
+msgid "Open the m'Manager settings"
+msgstr ""
